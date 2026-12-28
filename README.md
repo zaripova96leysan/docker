@@ -14,4 +14,4 @@
 Скопируйте шаблон `.env.example` в `.env` и при необходимости отредактируйте:
 
 ```bash
-cp .env.example .env
+cp .env.example .envGet-Content .gitignore
